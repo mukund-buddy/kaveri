@@ -1,0 +1,25 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Email": "",
+        "Name": "Kaveri"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Lightweight CPU, memory, thermal, storage, and battery card for Kaveri desktop.",
+    "EnabledByDefault": true,
+    "FormFactors": [
+      "desktop"
+    ],
+    "Icon": "utilities-system-monitor",
+    "Id": "org.kaveri.vitals",
+    "License": "MIT",
+    "Name": "Kaveri System Vitals",
+    "Version": "2.0.0"
+  },
+  "X-Plasma-API": "declarativeappletscript",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-MainScript": "ui/main.qml"
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="tasksJson" type="String">
+            <label>Serialized task checklist items</label>
+            <default>[{"text":"Explore Kaveri 2.0 home screen","done":false},{"text":"Try Focus timer on clock card","done":false},{"text":"Press Alt+F1 or Super for apps","done":false}]</default>
+        </entry>
+        <entry name="memoText" type="String">
+            <label>Free-form scratchpad note</label>
+            <default>Kaveri Studio — calm, grounded, legible.</default>
+        </entry>
+        <entry name="activeTab" type="Int">
+            <label>Active tab (0=Tasks, 1=Pad)</label>
+            <default>0</default>
+        </entry>
+    </group>
+</kcfg>

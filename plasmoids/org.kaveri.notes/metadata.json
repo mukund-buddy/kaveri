@@ -1,0 +1,25 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Email": "",
+        "Name": "Kaveri"
+      }
+    ],
+    "Category": "Utilities",
+    "Description": "Persistent quick tasks checklist and scratchpad card for Kaveri desktop.",
+    "EnabledByDefault": true,
+    "FormFactors": [
+      "desktop"
+    ],
+    "Icon": "accessories-text-editor",
+    "Id": "org.kaveri.notes",
+    "License": "MIT",
+    "Name": "Kaveri Desk Notes",
+    "Version": "2.0.0"
+  },
+  "X-Plasma-API": "declarativeappletscript",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-MainScript": "ui/main.qml"
+}

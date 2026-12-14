@@ -1,0 +1,25 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Email": "",
+        "Name": "Kaveri"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Now Playing media controls, quick workspace launchers, and session actions for Kaveri desktop.",
+    "EnabledByDefault": true,
+    "FormFactors": [
+      "desktop"
+    ],
+    "Icon": "start-here-kaveri",
+    "Id": "org.kaveri.hub",
+    "License": "MIT",
+    "Name": "Kaveri Workspace Hub",
+    "Version": "2.0.0"
+  },
+  "X-Plasma-API": "declarativeappletscript",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-MainScript": "ui/main.qml"
+}

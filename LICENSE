@@ -1,0 +1,16 @@
+# Kaveri 2.0 — Licensing
+
+Kaveri is split-licensed under standard open-source licenses:
+
+| Part | License | File |
+|---|---|---|
+| Theme artwork: Plasma style fork, Aurorae decoration, signature SVG icons, generated wallpapers, Look-and-Feel package, splash, previews, documentation | **LGPL-2.1-or-later** | [LICENSES/LGPL-2.1-or-later.txt](LICENSES/LGPL-2.1-or-later.txt) |
+| Scripts & QML widgets: `build.py`, `apply.sh`, `uninstall.sh`, `verify.sh`, `contrast_check.py`, `layout/kaveri-layout.js`, `plasmoids/` | **MIT** | [LICENSES/MIT.txt](LICENSES/MIT.txt) |
+
+The theme reuses the structural SVG framework of KDE Breeze (**LGPL-2.1-or-later**). The Kaveri concept, OKLCH palette, hand-drawn icons, procedural wallpaper, QML widgets, and automation scripts are copyright © 2026 **mukund-buddy**.
+
+Third-party notices, including IBM Plex (**SIL OFL 1.1**) and Pillow (**HPND**), are documented in [CREDITS.md](CREDITS.md).
+
+## Safety disclaimer
+
+**Use at your own risk.** The author is not liable for any damage, data loss, breakage, or loss of productivity caused by installing or using this theme. Everything in this repository consists of readable scripts, QML, JSON, SVG, and JPEG/PNG assets — no compiled binaries, no telemetry, no network calls, and no background daemons. `apply.sh` backs up your KDE configuration automatically to `~/.config/kaveri/pre-kaveri-backup/`, and `./uninstall.sh --yes` restores it cleanly.

@@ -1,0 +1,48 @@
+Contrast audit:
+  [ok ] body text on bg            10.64:1  (need 7.0-11.0)
+  [ok ] body text on surface        9.83:1  (need 7.0-11.0)
+  [ok ] body text on surface2       8.99:1  (need 7.0-11.0)
+  [ok ] body text on surface3       8.07:1  (need 7.0-11.0)
+  [ok ] secondary on surface        5.55:1  (need 4.5-10.0)
+  [ok ] secondary on bg             6.00:1  (need 4.5-10.0)
+  [ok ] disabled on surface         4.05:1  (need 3.0-6.0)
+  [ok ] focus ring on bg            8.26:1  (need 3.0-12.0)
+  [ok ] accent link on surface      4.55:1  (need 4.0-9.0)
+  [ok ] on-accent text              5.51:1  (need 4.5-15.0)
+  [ok ] error on surface            3.54:1  (need 3.0-10.0)
+  [ok ] warn on surface             6.38:1  (need 4.0-12.0)
+  [ok ] ok on surface               5.30:1  (need 3.0-10.0)
+  [ok ] info on surface             5.61:1  (need 4.0-11.0)
+  [ok ] selection text              7.67:1  (need 4.5-14.0)
+  [ok ] ansi  0 #828a85         4.87:1  (need >=4.5)
+  [ok ] ansi  1 #bd766e         4.92:1  (need >=4.5)
+  [ok ] ansi  2 #7da484         6.18:1  (need >=4.5)
+  [ok ] ansi  3 #d4b27d         8.60:1  (need >=4.5)
+  [ok ] ansi  4 #799eb4         6.05:1  (need >=4.5)
+  [ok ] ansi  5 #b492b0         6.31:1  (need >=4.5)
+  [ok ] ansi  6 #7ab1ad         7.17:1  (need >=4.5)
+  [ok ] ansi  7 #bfc6c2         9.92:1  (need >=4.5)
+  [ok ] ansi  8 #939a96         6.00:1  (need >=4.5)
+  [ok ] ansi  9 #e1938a         7.19:1  (need >=4.5)
+  [ok ] ansi 10 #9ac4a2         8.87:1  (need >=4.5)
+  [ok ] ansi 11 #eccc99        11.23:1  (need >=4.5)
+  [ok ] ansi 12 #96bed6         8.74:1  (need >=4.5)
+  [ok ] ansi 13 #d5b0d0         9.00:1  (need >=4.5)
+  [ok ] ansi 14 #9bd0cc        10.10:1  (need >=4.5)
+  [ok ] ansi 15 #e1e6e3        13.67:1  (need >=4.5)
+
+Palette:
+  bg          #171c19
+  surface     #1e2320
+  surface2    #252a27
+  surface3    #2c322e
+  border      #363c38
+  border_hi   #494f4b
+  text        #c5cdc8
+  secondary   #939a96
+  base        #56957d
+  hi          #90bdaa
+  selection   #2f453c
+  ok          #739f7c
+  warn        #c79d59
+  error       #b25f56

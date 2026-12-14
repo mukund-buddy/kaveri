@@ -1,0 +1,25 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Email": "",
+        "Name": "Kaveri"
+      }
+    ],
+    "Category": "Date and Time",
+    "Description": "Editorial dawn clock, solar horizon progress, and built-in focus timer for Kaveri desktop.",
+    "EnabledByDefault": true,
+    "FormFactors": [
+      "desktop"
+    ],
+    "Icon": "preferences-system-time",
+    "Id": "org.kaveri.clock",
+    "License": "MIT",
+    "Name": "Kaveri Dawn Clock",
+    "Version": "2.0.0"
+  },
+  "X-Plasma-API": "declarativeappletscript",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-MainScript": "ui/main.qml"
+}

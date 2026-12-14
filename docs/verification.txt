@@ -1,0 +1,65 @@
+
+[build and audit]
+  [ok ] dist/ present
+  [ok ] apply.sh executable
+  [ok ] contrast audit (see docs/contrast-audit.txt)
+
+[applied keys]
+  [ok ] kdeglobals/KDE/LookAndFeelPackage = kaveri
+  [ok ] kdeglobals/General/ColorScheme = Kaveri
+  [ok ] kdeglobals/Icons/Theme = kaveri
+  [ok ] plasmarc/Theme/name = kaveri
+  [ok ] kwinrc/org.kde.kdecoration2/library = org.kde.kwin.aurorae
+  [ok ] kwinrc/org.kde.kdecoration2/theme = __aurorae__svg__kaveri
+  [ok ] ksplashrc/KSplash/Theme = kaveri
+  [ok ] konsolerc/Desktop Entry/DefaultProfile = Kaveri.profile
+
+[installed assets]
+  [ok ] .local/share/plasma/desktoptheme/kaveri/metadata.json
+  [ok ] .local/share/aurorae/themes/kaveri/decoration.svg
+  [ok ] .local/share/aurorae/themes/kaveri/kaverirc
+  [ok ] .local/share/icons/kaveri/index.theme
+  [ok ] .local/share/color-schemes/Kaveri.colors
+  [ok ] .local/share/konsole/Kaveri.colorscheme
+  [ok ] .local/share/konsole/Kaveri.profile
+  [ok ] .local/share/plasma/look-and-feel/kaveri/metadata.json
+  [ok ] .local/share/plasma/plasmoids/org.kaveri.clock/contents/ui/main.qml
+  [ok ] .local/share/plasma/plasmoids/org.kaveri.vitals/contents/ui/main.qml
+  [ok ] .local/share/plasma/plasmoids/org.kaveri.hub/contents/ui/main.qml
+  [ok ] .local/share/plasma/plasmoids/org.kaveri.notes/contents/ui/main.qml
+  [ok ] .local/share/wallpapers/kaveri/contents/images/1366x768.jpg
+  [ok ] .local/share/wallpapers/kaveri/contents/images/1920x1080.jpg
+  [ok ] .config/gtk-3.0/gtk.css
+  [ok ] .config/gtk-4.0/gtk.css
+  [ok ] .config/fontconfig/fonts.conf
+
+[fonts]
+  [ok ] IBM Plex Sans -> IBMPlexSans-Regular.ttf: "IBM Plex Sans" "Regular"
+  [ok ] IBM Plex Mono -> IBMPlexMono-Regular.ttf: "IBM Plex Mono" "Regular"
+
+[core icons]
+  [ok ] start-here-kaveri -> .local/share/icons/kaveri/32x32/apps/start-here-kaveri.svg
+  [ok ] org.kde.dolphin -> .local/share/icons/kaveri/32x32/apps/org.kde.dolphin.svg
+  [ok ] utilities-terminal -> .local/share/icons/kaveri/32x32/apps/utilities-terminal.svg
+  [ok ] accessories-text-editor -> .local/share/icons/kaveri/32x32/apps/accessories-text-editor.svg
+  [ok ] preferences-system -> .local/share/icons/kaveri/32x32/apps/preferences-system.svg
+  [ok ] system-software-update -> .local/share/icons/kaveri/32x32/apps/system-software-update.svg
+  [ok ] folder -> .local/share/icons/kaveri/32x32/places/folder.svg
+  [ok ] inode-directory -> .local/share/icons/kaveri/32x32/places/inode-directory.svg
+  [ok ] text-markdown -> .local/share/icons/kaveri/32x32/mimetypes/text-markdown.svg
+  [ok ] video-mp4 -> .local/share/icons/kaveri/32x32/mimetypes/video-mp4.svg
+  [ok ] audio-mpeg -> .local/share/icons/kaveri/32x32/mimetypes/audio-mpeg.svg
+  [ok ] application-zip -> .local/share/icons/kaveri/32x32/mimetypes/application-zip.svg
+
+[System Settings icon audit]
+  [ok ] 76 kcm icons resolved
+
+[wallpaper weight]
+  [ok ] 1366x768.jpg 67 KB (<400 KB)
+  [ok ] 1920x1080.jpg 112 KB (<400 KB)
+
+[portable uninstall and backup]
+  [ok ] uninstall.sh executable
+  [ok ] pre-kaveri-backup present
+
+47 passed, 0 failed
